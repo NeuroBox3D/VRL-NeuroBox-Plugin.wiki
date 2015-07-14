@@ -6,6 +6,7 @@
 
 * [Deployment](Deployment)
 * [CI and testing](CIAndTesting)
+* [Misc notes](Misc)
 * Publication
 
 ## Linkout
