@@ -10,4 +10,4 @@
 
 ## Linkout
 
-Find the NeuroBox website right here: [NeuroBox](www.neurobox.eu)
+Find the NeuroBox website right here: [NeuroBox](http://www.neurobox.eu)
