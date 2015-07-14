@@ -1,4 +1,4 @@
-# Welcome to our GitHub Wiki
+# Welcome to the NeuroBox3D GitHub Wiki
 
 ***
 
