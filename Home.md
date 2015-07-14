@@ -2,7 +2,7 @@
 
 ***
 
-## Table of Content:
+## Table of Content
 
 * [Deployment](Deployment)
 * [CI and testing](CIAndTesting)
