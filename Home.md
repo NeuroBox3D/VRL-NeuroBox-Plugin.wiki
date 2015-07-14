@@ -1,4 +1,4 @@
-# Welcome to the VRL-NeuroBox-Plugin wiki!
+# Welcome to our GitHub Wiki
 
 ***
 
