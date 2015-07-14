@@ -6,5 +6,8 @@
 
 * [Deployment](Deployment)
 * [CI and testing](CIAndTesting)
-* [Website](www.neurobox.eu)
 * Publication
+
+## Linkout
+
+Find the NeuroBox website right here: [NeuroBox](www.neurobox.eu)
