@@ -1,1 +1,1 @@
-NeuroBox sidebar
+[NeuroBox](http://www.neurobox.eu)
