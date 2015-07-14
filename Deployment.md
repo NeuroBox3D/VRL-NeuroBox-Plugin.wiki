@@ -1,10 +1,12 @@
 # General information
 
 The VRL Plugins for the current *N*euro*B*ox *r*e*l*ea*s*e (*nbrls* following) are deployed for now to /home/gitrepos/NeuroBox-Releases on Quadruped within a single tar ball and md5 checksum.
-Naming convention:
+**Naming convention:**
 * neurobox-v0.1-ff (ff stands for feature freeze)
 * neurobox-v0.1 (final release)
 ***
+
+Note: This are the release builds - one can find the development versions on Jenkins in the build artifacts for HEAD revision builds of the plugins (SVN head UG and GIT master branches for the VRL Java Projects).
 
 # Steps to obtain the current *nbrls*:
 
