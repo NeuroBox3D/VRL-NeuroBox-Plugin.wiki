@@ -1,5 +1,5 @@
 Welcome to the VRL-NeuroBox-Plugin wiki!
 
-TOC:
+Table of Content:
 
-[Deployment]
+[Deployment](Deployment)
