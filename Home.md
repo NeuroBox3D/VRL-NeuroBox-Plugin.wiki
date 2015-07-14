@@ -7,3 +7,4 @@
 * [Deployment](Deployment)
 * [CI and testing](CIAndTesting)
 * [Website](www.neurobox.eu)
+* Publication
