@@ -6,6 +6,7 @@
 
 * [Deployment](Deployment)
 * [CI and testing](CIAndTesting)
+* [How to use the SynapseDistributionGenerator](How to use the SynapseDistributionGenerator)
 * [Miscellaneous](Misc)
 * References
 
