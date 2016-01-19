@@ -1,5 +1,5 @@
 # Introduction
-The _NeuroBox_ component `SynapseDistributionGenerator` is designed to create and manage distributions of synapses on neuron morphologies, which are given as a graphs consisting of vertices in a three-dimensional space and edges connecting them.
+The _NeuroBox_ component `SynapseDistributionGenerator` is designed to create and manage distributions of synapses on neuron morphologies, which are given as graphs consisting of vertices in a three-dimensional space and edges connecting them.
 
 # Supported file format
 Neuron morphologies are supported in the ProMesh `*.ugx` file format (s. http://promesh3d.com/).
